@@ -1,0 +1,6 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::selection { background: #a5b5ff; color: white; }
